@@ -81,6 +81,33 @@ python3 -m http.server 8080
 # open http://localhost:8080
 ```
 
+## Standalone tool repositories
+
+Every flagship tool also has its own repository with a dedicated live demo:
+
+| Tool | Repository | Live |
+| :-- | :-- | :-- |
+| JSON Formatter | [json-formatter](https://github.com/sarfaraz-ahmad-sa/json-formatter) | [demo](https://sarfaraz-ahmad-sa.github.io/json-formatter/) |
+| Regex Tester | [regex-tester](https://github.com/sarfaraz-ahmad-sa/regex-tester) | [demo](https://sarfaraz-ahmad-sa.github.io/regex-tester/) |
+| Strong Password Generator | [password-generator](https://github.com/sarfaraz-ahmad-sa/password-generator) | [demo](https://sarfaraz-ahmad-sa.github.io/password-generator/) |
+| Hash Generator | [hash-generator](https://github.com/sarfaraz-ahmad-sa/hash-generator) | [demo](https://sarfaraz-ahmad-sa.github.io/hash-generator/) |
+| Base64 Encoder & Decoder | [base64-toolkit](https://github.com/sarfaraz-ahmad-sa/base64-toolkit) | [demo](https://sarfaraz-ahmad-sa.github.io/base64-toolkit/) |
+| Text Diff Checker | [text-diff](https://github.com/sarfaraz-ahmad-sa/text-diff) | [demo](https://sarfaraz-ahmad-sa.github.io/text-diff/) |
+| Word & Character Counter | [word-counter](https://github.com/sarfaraz-ahmad-sa/word-counter) | [demo](https://sarfaraz-ahmad-sa.github.io/word-counter/) |
+| Markdown to HTML | [markdown-to-html](https://github.com/sarfaraz-ahmad-sa/markdown-to-html) | [demo](https://sarfaraz-ahmad-sa.github.io/markdown-to-html/) |
+| CSV to JSON | [csv-json-converter](https://github.com/sarfaraz-ahmad-sa/csv-json-converter) | [demo](https://sarfaraz-ahmad-sa.github.io/csv-json-converter/) |
+| Unit Converter | [unit-converter](https://github.com/sarfaraz-ahmad-sa/unit-converter) | [demo](https://sarfaraz-ahmad-sa.github.io/unit-converter/) |
+| Loan EMI Calculator | [emi-calculator](https://github.com/sarfaraz-ahmad-sa/emi-calculator) | [demo](https://sarfaraz-ahmad-sa.github.io/emi-calculator/) |
+| Zakat Calculator | [zakat-calculator](https://github.com/sarfaraz-ahmad-sa/zakat-calculator) | [demo](https://sarfaraz-ahmad-sa.github.io/zakat-calculator/) |
+| BMI Calculator | [bmi-calculator](https://github.com/sarfaraz-ahmad-sa/bmi-calculator) | [demo](https://sarfaraz-ahmad-sa.github.io/bmi-calculator/) |
+| Color Converter | [color-converter](https://github.com/sarfaraz-ahmad-sa/color-converter) | [demo](https://sarfaraz-ahmad-sa.github.io/color-converter/) |
+| CSS Gradient Generator | [css-gradient-generator](https://github.com/sarfaraz-ahmad-sa/css-gradient-generator) | [demo](https://sarfaraz-ahmad-sa.github.io/css-gradient-generator/) |
+| UTM Builder | [utm-builder](https://github.com/sarfaraz-ahmad-sa/utm-builder) | [demo](https://sarfaraz-ahmad-sa.github.io/utm-builder/) |
+| Meta Tag Generator | [meta-tag-generator](https://github.com/sarfaraz-ahmad-sa/meta-tag-generator) | [demo](https://sarfaraz-ahmad-sa.github.io/meta-tag-generator/) |
+| JWT Decoder | [jwt-decoder](https://github.com/sarfaraz-ahmad-sa/jwt-decoder) | [demo](https://sarfaraz-ahmad-sa.github.io/jwt-decoder/) |
+| Unix Timestamp Converter | [unix-timestamp-converter](https://github.com/sarfaraz-ahmad-sa/unix-timestamp-converter) | [demo](https://sarfaraz-ahmad-sa.github.io/unix-timestamp-converter/) |
+| Pomodoro Timer | [pomodoro-timer](https://github.com/sarfaraz-ahmad-sa/pomodoro-timer) | [demo](https://sarfaraz-ahmad-sa.github.io/pomodoro-timer/) |
+
 ## Related SEEF tools
 
 - [SEEF Invoice](https://sarfaraz-ahmad-sa.github.io/seefinvoice/) — invoice generator with PDF export
